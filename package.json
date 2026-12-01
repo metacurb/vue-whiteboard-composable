@@ -54,7 +54,7 @@
     "eslint": "^10.9.1",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-oxlint": "~1.56.0",
-    "eslint-plugin-vue": "~10.9.0",
+    "eslint-plugin-vue": "~10.12.1",
     "jiti": "^2.6.1",
     "jsdom": "^29.1.1",
     "npm-run-all2": "^9.0.1",
