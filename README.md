@@ -33,6 +33,8 @@ npm i vue-whiteboard-composable
 
 ## Local Development
 
+Use Node.js 24.15 or later in the Node.js 24 release line and pnpm.
+
 If you'd like to try out the demo app locally, you can clone the repository and run the development server:
 
 ```bash
